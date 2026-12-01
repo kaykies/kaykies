@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<a href="https://decomytree.io/t/JJa4SV?invite=JJa4SV">𝙙𝙚𝙘𝙤𝙧𝙖𝙩𝙚 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
+<a href="https://colormytree.me/2026/01KC4FZ19XFNA4HXPBAF13HCFW">𝙘𝙤𝙡𝙤𝙧 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
 </p>
 
 <p align="center">
