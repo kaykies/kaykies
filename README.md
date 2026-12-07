@@ -8,13 +8,15 @@
 <img width="750" height="250" alt="Baslksz7_20261123194158" src="https://github.com/user-attachments/assets/3033c0d6-8f3e-4ff8-8b33-457f9d6a123c" />
 </p>
 
-<p align="center">
-<a href="https://decomytree.io/t/JJa4SV?invite=JJa4SV">𝙙𝙚𝙘𝙤 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
-</p>
 
 <p align="center">
 <a href="https://colormytree.me/2026/01KC4FZ19XFNA4HXPBAF13HCFW">𝙘𝙤𝙡𝙤𝙧 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
 </p>
+
+<p align="center">
+if you drop user ill try my best to sign back. also will rmk sp, in time to come.. send gimmicks!!/nf
+</p>
+
 
 <p align="center">
 ✦ <a href="https://kaysome.atabook.org/">𝘢𝘵𝘢𝘣𝘰𝘰𝘬</a> ✦ <a href="https://kaykiez.straw.page/">𝘴𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦</a> ✦ <a href="https://en.pronouns.page/@kaykies">𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴𝘱𝘢𝘨𝘦</a> ✦
