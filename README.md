@@ -1,12 +1,10 @@
 
 
-
-
-
-
 <p align="center">
-<img width="750" height="250" alt="Baslksz7_20261123194158" src="https://github.com/user-attachments/assets/3033c0d6-8f3e-4ff8-8b33-457f9d6a123c" />
+<img width="800" height="400" alt="tumblr_c28fcc517b55a99ed2d68908afb38966_45f0444b_2048" src="https://github.com/user-attachments/assets/c2b336e3-66cf-4719-ba24-a3b58d139e3e" />
 </p>
+
+
 
 
 <p align="center">
@@ -25,15 +23,15 @@ if you drop user ill try my best to sign back. also will rmk sp, in time to come
 <h1></h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kaykies&label=゛゛𝓒𝐡𝐢𝐦𝐞𝐫𝐚𝐬゛゛&color=702218&base=15000" />
+  <img src="https://komarev.com/ghpvc/?username=kaykies&label=゛゛𝓒𝐡𝐢𝐦𝐞𝐫𝐚𝐬゛゛&color=BA684C&base=15000" />
 </p>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=991414&center=true&vCenter=true&width=435&lines=%F0%9D%90%9B%F0%9D%90%9A%F0%9D%90%9B%F0%9D%90%B2+%F0%9D%90%A5%F0%9D%90%A8%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0+%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE+%F0%9D%90%A2%F0%9D%90%AC+%F0%9D%90%9A+%F0%9D%90%A5%F0%9D%90%A8%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%F0%9D%90%B2+%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%9D%F0%9D%90%9E;%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE'%F0%9D%90%AB%F0%9D%90%9E+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%9B%F0%9D%90%A8%F0%9D%90%AD%F0%9D%90%AD%F0%9D%90%A5%F0%9D%90%9E%2C+%F0%9D%90%9D%F0%9D%90%AB..%F0%9D%90%AC%2C+%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A5%F0%9D%90%9E%F0%9D%90%AD+%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%A0%F0%9D%90%A1%F0%9D%90%AD%F0%9D%90%AC;%F0%9D%90%9B%F0%9D%90%9A%F0%9D%90%9B%F0%9D%90%B2+%F0%9D%90%A5%F0%9D%90%A8%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0+%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE+%F0%9D%90%A2%F0%9D%90%AC+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%A8%F0%9D%90%A7%F0%9D%90%A5%F0%9D%90%B2+%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%9C%F0%9D%90%9E;%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE'%F0%9D%90%AB%F0%9D%90%9E+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%9B%F0%9D%90%A8%F0%9D%90%AD%F0%9D%90%AD%F0%9D%90%A5%F0%9D%90%9E%2C+%F0%9D%90%9D%F0%9D%90%AB..%F0%9D%90%AC%2C+%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5+%F0%9D%90%A6%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%9E;%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%9E'%F0%9D%90%AC+%F0%9D%90%9A+%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A7%F0%9D%90%A0%F0%9D%90%9E%F0%9D%90%AB+%F0%9D%90%A2%F0%9D%90%A7+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%AD;%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9D+%F0%9D%90%A2+%F0%9D%90%A4%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%B0+%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE+%F0%9D%90%A0%F0%9D%90%A8%F0%9D%90%AD+%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9E+%F0%9D%90%A4%F0%9D%90%9E%F0%9D%90%B2+%F0%9D%90%AD%F0%9D%90%A8+%F0%9D%90%A2%F0%9D%90%AD+%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=E68360&center=true&vCenter=true&width=435&lines=%F0%9D%90%9B%F0%9D%90%9A%F0%9D%90%9B%F0%9D%90%B2+%F0%9D%90%A5%F0%9D%90%A8%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0+%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE+%F0%9D%90%A2%F0%9D%90%AC+%F0%9D%90%9A+%F0%9D%90%A5%F0%9D%90%A8%F0%9D%90%A7%F0%9D%90%9E%F0%9D%90%A5%F0%9D%90%B2+%F0%9D%90%AB%F0%9D%90%A2%F0%9D%90%9D%F0%9D%90%9E;%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE'%F0%9D%90%AB%F0%9D%90%9E+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%9B%F0%9D%90%A8%F0%9D%90%AD%F0%9D%90%AD%F0%9D%90%A5%F0%9D%90%9E%2C+%F0%9D%90%9D%F0%9D%90%AB..%F0%9D%90%AC%2C+%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%A8%F0%9D%90%A5%F0%9D%90%9E%F0%9D%90%AD+%F0%9D%90%A5%F0%9D%90%A2%F0%9D%90%A0%F0%9D%90%A1%F0%9D%90%AD%F0%9D%90%AC;%F0%9D%90%9B%F0%9D%90%9A%F0%9D%90%9B%F0%9D%90%B2+%F0%9D%90%A5%F0%9D%90%A8%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%A0+%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE+%F0%9D%90%A2%F0%9D%90%AC+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%A8%F0%9D%90%A7%F0%9D%90%A5%F0%9D%90%B2+%F0%9D%90%AF%F0%9D%90%A2%F0%9D%90%9C%F0%9D%90%9E;%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE'%F0%9D%90%AB%F0%9D%90%9E+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%9B%F0%9D%90%A8%F0%9D%90%AD%F0%9D%90%AD%F0%9D%90%A5%F0%9D%90%9E%2C+%F0%9D%90%9D%F0%9D%90%AB..%F0%9D%90%AC%2C+%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5+%F0%9D%90%A6%F0%9D%90%A2%F0%9D%90%A7%F0%9D%90%9E;%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%AB%F0%9D%90%9E'%F0%9D%90%AC+%F0%9D%90%9A+%F0%9D%90%A1%F0%9D%90%AE%F0%9D%90%A7%F0%9D%90%A0%F0%9D%90%9E%F0%9D%90%AB+%F0%9D%90%A2%F0%9D%90%A7+%F0%9D%90%A6%F0%9D%90%B2+%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%9A%F0%9D%90%AB%F0%9D%90%AD;%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%9D+%F0%9D%90%A2+%F0%9D%90%A4%F0%9D%90%A7%F0%9D%90%A8%F0%9D%90%B0+%F0%9D%90%B2%F0%9D%90%A8%F0%9D%90%AE+%F0%9D%90%A0%F0%9D%90%A8%F0%9D%90%AD+%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9E+%F0%9D%90%A4%F0%9D%90%9E%F0%9D%90%B2+%F0%9D%90%AD%F0%9D%90%A8+%F0%9D%90%A2%F0%9D%90%AD+%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%A5" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
-<img width="468" height="468" alt="Baslksz4_20261123181626" src="https://github.com/user-attachments/assets/48b3ba90-e860-4dc5-adef-b83b1a7f72e3" />
+<img width="200" height="180" alt="tumblr_229b9234340a1ea3e9da4e167b49f247_2da57da5_2048" src="https://github.com/user-attachments/assets/c7aa9e97-4516-4a1c-9c0c-cd2f4ba3a7cc" />
 </p>
 
 
@@ -42,7 +40,7 @@ if you drop user ill try my best to sign back. also will rmk sp, in time to come
 
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1&pause=1&color=991414&center=true&vCenter=true&multiline=true&repeat=false&width=435&height=67&lines=%F0%9D%90%8A%F0%9D%90%9A%F0%9D%90%B2+%2F+%F0%9D%90%8C%F0%9D%90%B2%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A2%F0%9D%90%A6%F0%9D%90%A8%F0%9D%90%AC;%F0%9D%90%AC%F0%9D%90%A8+%2F+%F0%9D%90%AC%F0%9D%90%A9%F0%9D%9F%91%F0%9D%9F%96%F0%9D%9F%95;%F0%9D%90%8F%F0%9D%90%A8%F0%9D%90%A7%F0%9D%90%B2+%F0%9D%90%93%F0%9D%90%A8%F0%9D%90%B0%F0%9D%90%A7'%F0%9D%90%AC+%F0%9D%90%8C%F0%9D%90%B2%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A2+%F0%9D%90%A2%F0%9D%90%A7%3A" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1&pause=1&color=693530&center=true&vCenter=true&multiline=true&repeat=false&width=435&height=67&lines=%F0%9D%90%8A%F0%9D%90%9A%F0%9D%90%B2+%2F+%F0%9D%90%8C%F0%9D%90%B2%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A2%F0%9D%90%A6%F0%9D%90%A8%F0%9D%90%AC;%F0%9D%90%AC%F0%9D%90%A8+%2F+%F0%9D%90%AC%F0%9D%90%A9%F0%9D%9F%91%F0%9D%9F%96%F0%9D%9F%95;%F0%9D%90%8F%F0%9D%90%A8%F0%9D%90%A7%F0%9D%90%B2+%F0%9D%90%93%F0%9D%90%A8%F0%9D%90%B0%F0%9D%90%A7'%F0%9D%90%AC+%F0%9D%90%8C%F0%9D%90%B2%F0%9D%90%9D%F0%9D%90%9E%F0%9D%90%A2+%F0%9D%90%A2%F0%9D%90%A7%3A" alt="Typing SVG" /></a>
 </p>
 
 
@@ -53,16 +51,13 @@ if you drop user ill try my best to sign back. also will rmk sp, in time to come
 </p>
 
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1&pause=1&color=991414&center=true&multiline=true&repeat=false&width=435&height=23&lines=%F0%9D%90%AC%F0%9D%90%A9%F0%9D%90%9E%F0%9D%90%9C%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%A5+%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A4%F0%9D%90%AC+%F0%9D%90%AD%F0%9D%90%A8+%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%AC%F0%9D%90%9E+%F0%9D%90%A9%F0%9D%90%9E%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%A5%F0%9D%90%9E!" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=1&pause=1&color=693530&center=true&multiline=true&repeat=false&width=435&height=23&lines=%F0%9D%90%AC%F0%9D%90%A9%F0%9D%90%9E%F0%9D%90%9C%F0%9D%90%A2%F0%9D%90%9A%F0%9D%90%A5+%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9A%F0%9D%90%A7%F0%9D%90%A4%F0%9D%90%AC+%F0%9D%90%AD%F0%9D%90%A8+%F0%9D%90%AD%F0%9D%90%A1%F0%9D%90%9E%F0%9D%90%AC%F0%9D%90%9E+%F0%9D%90%A9%F0%9D%90%9E%F0%9D%90%A8%F0%9D%90%A9%F0%9D%90%A5%F0%9D%90%9E!" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
-<img width="120" height="105" alt="Baslksz4_20261123182431" src="https://github.com/user-attachments/assets/6b09d248-22f0-430d-96ac-177bcb52c50d" />
+<img width="982" height="517" alt="tumblr_3fb52356f1e45c7f93b4b010b368f5d2_b4ecc92e_1280" src="https://github.com/user-attachments/assets/859bfddc-2357-438b-8d23-ebaa26921894" />
 </p>
 
-<p align="center">
-<img width="750" height="250" alt="Baslksz7_20261123194204" src="https://github.com/user-attachments/assets/f7e2a6d5-b12f-4c31-92d1-8069c3028043" />
-</p>
 
 <h1></h1>
 
@@ -71,4 +66,5 @@ if you drop user ill try my best to sign back. also will rmk sp, in time to come
 </p>
 <p align="center">
 i cant delete him im so freaking sorry
+  cr. to dearestluka on tumblr
 </p>
