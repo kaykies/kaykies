@@ -5,17 +5,6 @@
 </p>
 
 
-
-
-<p align="center">
-<a href="https://colormytree.me/2026/01KC4FZ19XFNA4HXPBAF13HCFW">𝙘𝙤𝙡𝙤𝙧 𝙢𝙮 𝙩𝙧𝙚𝙚</a> 
-</p>
-
-<p align="center">
-if you drop user ill try my best to sign back. also will rmk sp, in time to come.. send gimmicks!!/nf
-</p>
-
-
 <p align="center">
 ✦ <a href="https://kaysome.atabook.org/">𝘢𝘵𝘢𝘣𝘰𝘰𝘬</a> ✦ <a href="https://kaykies.straw.page/">𝘴𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦</a> ✦ <a href="https://en.pronouns.page/@kaykies">𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴𝘱𝘢𝘨𝘦</a> ✦
 </p>
