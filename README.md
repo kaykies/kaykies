@@ -1,5 +1,5 @@
 <p align="center">
-  will remake, eventually..
+  will remake, eventually.. gotta lock in ughh
 </p>
 
 <p align="center">
