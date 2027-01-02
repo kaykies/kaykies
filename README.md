@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-<a href="https://kaylovemail.straw.page">LPVEMAIL</a>
+<a href="https://kaylovemail.straw.page">LOVEMAIL!!</a>
 </p>
 
 <h1></h1>
