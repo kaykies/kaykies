@@ -6,6 +6,10 @@
 ✦ <a href="https://kaysome.atabook.org/">𝘢𝘵𝘢𝘣𝘰𝘰𝘬</a> ✦ <a href="https://kaykies.straw.page/">𝘴𝘵𝘳𝘢𝘸𝘱𝘢𝘨𝘦</a> ✦ <a href="https://en.pronouns.page/@kaykies">𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴𝘱𝘢𝘨𝘦</a> ✦
 </p>
 
+<p align="center">
+<a href="https://kaylovemail.straw.page">LPVEMAIL</a>
+</p>
+
 <h1></h1>
 
 <p align="center">
